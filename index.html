@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel's World</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Samuel's World</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#carousel">Gallery</a></li>
+                    <li><a href="#quiz">Quiz</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Welcome to MY planet🌍🌍</h1>
+                <div class="greeting-container">
+                    <div class="greeting" id="greeting">Hello there!</div>
+                    <div class="datetime" id="datetime">Loading time and date...</div>
+                </div>
+                <p>Experience a website that adapts to you with dynamic content, beautiful visuals, and interactive elements.</p>
+                <div class="hero-buttons">
+                    <a href="#carousel" class="btn">View Gallery</a>
+                    <a href="#quiz" class="btn btn-secondary">Take the Quiz</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section" id="carousel">
+        <div class="container">
+            <h2>Check This OUT</h2>
+            <div class="carousel-container">
+                <div class="carousel" id="imageCarousel">
+                    <div class="carousel-item">
+                        <img src="https://media.istockphoto.com/id/1587257999/photo/jollof-rice-ghana-and-west-african-dish.jpg?s=1024x1024&w=is&k=20&c=ZFXMIsVJ6551Sj5Xc8wa4mcXK1n8JXOgM2oQsdyl0gY=" alt="Jollof Rice">
+                        <div class="carousel-caption">
+                            <h3>Jollof Rice</h3>
+                            <p>Experience the grandeur of my resturant place your order ➡️ <a href="" style="color: white;">resturant</a></p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://media.istockphoto.com/id/1398349488/photo/amala-and-ewedu.jpg?s=612x612&w=0&k=20&c=-DTj5xJ2tCCTiLj4iTXi8n1iTa23yjvQchmPxt09V4c=" alt="amala-and-ewedu">
+                        <div class="carousel-caption">
+                            <h3>Amala and Ewedu</h3>
+                            <p>mystical magical Nigeria traditional dish chech it out ➡️ <a href="https://oladelesamuel2009-glitch.github.io/Samuels-Restaurant-1/" style="color: white;">resturant</a></p>
+                        </div>
+                    </div>
+                   
+                    <div class="carousel-item">
+                        <img src="https://media.istockphoto.com/id/1338441186/photo/chinese-traditional-cuisine-sticky-braised-pork-belly-with-rice-on-white-plate.jpg?s=612x612&w=is&k=20&c=Pjr5aznTN8xqUldsKRl0bWgTWvIDA1Me3Cw30n-HxsM=" alt="Rice and Stew">
+                        <div class="carousel-caption">
+                            <h3>Rice and Stew</h3>
+                            <p>You favorite make sense dish don't miss out ➡️ <a href="https://oladelesamuel2009-glitch.github.io/Samuels-Restaurant-1/">resturant</a></p>
+                        </div>
+                    </div>
+
+                     <div class="carousel-item">
+                        <img src="https://media.istockphoto.com/id/637214478/photo/pasta-plate.jpg?s=612x612&w=0&k=20&c=oebCQG_Zfv2zJpobSzpF6JFNdsBQUjG6MdQh-En5l3c=" alt="Spagetti">
+                        <div class="carousel-caption">
+                            <h3>Spagetti</h3>
+                            <p>IF you looking for the best pasta dishes u know where to find it ➡️ <a href="https://oladelesamuel2009-glitch.github.io/Samuels-Restaurant-1/">Resturant</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="carousel-indicators" id="carouselIndicators">
+                <!-- Indicators will be added by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section" id="quiz">
+        <div class="container">
+            <h2>Simple Brainy Quiz🧠</h2>
+            <div class="quiz-container">
+                <div class="quiz-progress">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <div class="quiz-content" id="quizContent">
+                    <div class="quiz-question" id="question">Question will appear here</div>
+                    <div class="quiz-options" id="options">
+                        <!-- Options will be added by JavaScript -->
+                    </div>
+                    <button class="btn" id="nextQuestionBtn">Next Question</button>
+                </div>
+                <div class="quiz-result" id="quizResult">
+                    <h3>Quiz Completed!</h3>
+                    <p>You scored:</p>
+                    <div class="score" id="score">0/5</div>
+                    <p id="resultMessage">Keep learning and try again!</p>
+                    <button class="btn restart-quiz" id="restartQuiz">Restart Quiz</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <h2>Samuel's World</h2>
+                <p>The Very Best Place is Samuel's World</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Samuel's World✅. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+<script src="/script.js"></script>
+</body>
+</html>
